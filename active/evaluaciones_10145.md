@@ -4,6 +4,14 @@
 
 # CONTENIDOS Y FECHAS DE EVALUACIONES
 
+> ### ⚠️ Planificación ajustada post-paro
+>
+> Tras el paro, el programa del curso se ajustó: **el semestre cierra con Archivos y
+> no se abordará Recursión**. Las fechas de evaluaciones, el calendario de lecturas y
+> el cálculo de la nota de Laboratorio de este documento ya reflejan este ajuste. El
+> detalle semana a semana está en la sección
+> [Planificación ajustada post-paro](#planificación-ajustada-post-paro).
+
 > ### 📅 Calendario del curso
 >
 > Todas las fechas de este documento están publicadas en el calendario del curso,
@@ -17,6 +25,18 @@
 >
 > Si hubiera alguna discrepancia entre el calendario y este documento, **prevalece
 > lo indicado en este documento**.
+
+## PLANIFICACIÓN AJUSTADA POST-PARO
+
+| Semana del | Teoría | Laboratorio | Observaciones |
+| ---------- | ------ | ----------- | ------------- |
+| 07-12-26 | 08. Listas | Guía de Strings | Clases normales. Tarea 3 (07-12 al 13-12) |
+| 14-12-26 | — | — | **Semana de pruebas**: se suspenden Teoría y Laboratorio. Prueba 1 el sábado 19-12 |
+| 21-12-26 | 09. Archivos | Guía de Listas | Clases normales, excepto el feriado del viernes 25-12 |
+| 28-12-26 | Repaso de toda la materia | Repaso de toda la materia | **Última semana de clases**. Clases normales, excepto el feriado del viernes 01-01. Tarea 4 (28-12 al 02-01) |
+
+Después de la última semana de clases solo quedan las evaluaciones: Prueba 2
+(09-01-27), PER (11-01-27) y POR (16-01-27).
 
 ## TEORÍA 
 
@@ -91,11 +111,8 @@
     * Acceder a archivos por ruta absoluta y relativa.
     * *Encoding* y mapas de caracteres.
 
-10. Recursión:
-    * Concepto de recursión.
-    * Definición de funciones recursivas (Ecuaciones de recurrencia, caso base).
-    * Limitaciones y ventajas de la recursión.
-    * Recursión sobre objetos.
+> **Nota:** por la planificación ajustada post-paro, la unidad de **Recursión no se
+> aborda este semestre** y no se incluye en ninguna evaluación.
 
 ### CALENDARIO DE LECTURAS
 
@@ -114,7 +131,7 @@ Llegar con dudas es señal de que la lectura cumplió su función: la clase exis
 > **Excepción:** la lectura de la Semana 1 puede revisarse **después de la primera
 > clase y antes de la segunda**, para dar tiempo a instalar Python y organizarse.
 
-La columna *Semana del* indica el lunes que inicia cada semana; el plazo real es el inicio de tu primera clase de teoría de esa semana.
+La columna *Fecha* indica el lunes que inicia cada semana; el plazo real es el inicio de tu primera clase de teoría de esa semana.
 
 | Semana            | Fecha | Lectura                |
 | ----------------------- | ------------| -------------------- | 
@@ -125,12 +142,11 @@ La columna *Semana del* indica el lunes que inicia cada semana; el plazo real es
 |5| 19-10-26	      | 05. Funciones nativas e importadas |
 |6| 26-10-26	      | 06. Funciones propias |
 |7| 02-11-26	      | 07. Strings |
-|8| 09-11-26      | SEMANA DE PRUEBAS |
-|9|	16-11-26	      | 08. Listas |
-|10|	23-11-26	     | SIN LECTURA |
-|11|	30-11-26    | 09. Archivos |
-|12|	07-12-26   | 10. Recursión |
-|13|	14-12-26   | SEMANA DE PRUEBAS |
+|8–11| 09-11-26 al 04-12-26 | SUSPENSIÓN DE ACTIVIDADES (PARO) |
+|12| 07-12-26   | 08. Listas |
+|13| 14-12-26   | SEMANA DE PRUEBAS (sin clases de Teoría ni Laboratorio) |
+|14| 21-12-26   | 09. Archivos |
+|15| 28-12-26   | SIN LECTURA (repaso, última semana de clases) |
 
 En las semanas marcadas como **SIN LECTURA** o **SEMANA DE PRUEBAS** no se asigna material nuevo: son semanas de consolidación, repaso y evaluación.
 
@@ -140,12 +156,14 @@ En las semanas marcadas como **SIN LECTURA** o **SEMANA DE PRUEBAS** no se asign
 | Calificación            | Ponderación | Fecha                | Contenidos |
 | ----------------------- | ------------| -------------------- | ---------- |
 |Actividades en clases (A)| 10%         | En horario de clases |            |
-|Prueba 1 (P1)            | 45%         | 13-11-26             | Hasta Strings |
-|Prueba 2 (P2)           | 45%         | 18-12-26             | Hasta Recursión |
-|Prueba Optativa de Reemplazo (POR)<sup>1</sup> | -           | 08-01-27             | Hasta Recursión |
-|Prueba Especial Recuperativa (PER)<sup>2</sup> | -           | 04-01-27             | Evaluación a recuperar |
+|Prueba 1 (P1)            | 45%         | Sábado 19-12-26, bloque 3 | Hasta Strings |
+|Prueba 2 (P2)           | 45%         | Sábado 09-01-27, bloque 3 | Hasta Archivos |
+|Prueba Especial Recuperativa (PER)<sup>2</sup> | -           | Lunes 11-01-27, bloque por definir | Evaluación a recuperar |
+|Prueba Optativa de Reemplazo (POR)<sup>1</sup> | -           | Sábado 16-01-27, bloque 3 | Hasta Archivos |
 
 Todas las evaluaciones son acumulativas, es decir, la materia de la evaluación anterior se incluye en las evaluaciones que siguen.
+
+Este semestre **no se contempla PAS**.
 
 <sup>1</sup> La Prueba Optativa de Reemplazo (POR) reemplaza la nota que más perjudica al estudiante a todo evento, es decir, tanto si la nota es mejor, como si es peor a la nota original.
 
@@ -171,17 +189,26 @@ if asistencia < 0.75:
 
 | Calificación | Ponderación | Fecha | Contenidos |
 | ------------ | ------| -------- | ------- |
-|Tarea 1 (T1)  | 25% | 24-10-26 | Hasta Iteración |
-|Tarea 2 (T2)  | 25% | 07-11-26 | Hasta Funciones propias |
-|Tarea 3 (T3)  | 25% | 28-11-26 | Hasta Listas |
-|Tarea 4 (T4)  | 25% | 12-12-26 | Hasta Archivos |
+|Tarea 1 (T1)  | Ver cálculo | 24-10-26 | Hasta Iteración |
+|Tarea 2 (T2)  | Ver cálculo | 07-11-26 | Hasta Funciones propias |
+|Tarea 3 (T3)  | Ver cálculo | Del 07-12-26 al 13-12-26 | Hasta Strings |
+|Tarea 4 (T4)  | Ver cálculo | Del 28-12-26 al 02-01-27 | Hasta Archivos |
+
+La nota de Laboratorio se calcula con el **promedio de las 3 mejores tareas** (se
+descarta la nota más baja). **Excepción:** si el estudiante incurre en una falta al
+código de honor (uso de IA, copia con compañeros), no se descarta ninguna nota y se
+promedian las 4 tareas.
 
 El estudiante debe tener un **100%** de asistencia para aprobar la asignatura.
 
 El cálculo de la nota se hace siguiendo el siguiente algoritmo:
 
 ```python
-promedio_tareas = (T1 + T2 + T3 + T4)/4
+notas = [T1, T2, T3, T4]
+if falta_codigo_honor:
+    promedio_tareas = sum(notas) / 4
+else:
+    promedio_tareas = sum(sorted(notas, reverse=True)[:3]) / 3
 promedio_final = round(promedio_tareas, 1)
 if asistencia >= 1:
     promedio_final = promedio_final
