@@ -1,0 +1,3 @@
+HOLA
+Este es un texto de ejemplo
+Soy un archivo .txt, por lo que almaceno texto sin formato
